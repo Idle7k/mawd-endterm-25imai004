@@ -1,0 +1,20 @@
+A1. (b) Read a column by name
+A2. (c) 6 
+A3. (b)GROUP BY city
+A4. (c) 2
+A5. (b) ("Pali",) 
+A6. (c) 8000
+A7. (d) 422
+A8. (b) @app.post 
+A9. (d) 422
+A10. (b)/students?city=Pali
+A11. (b){{name}}
+A12. (b)python - multipart
+A13. (b) so the browser opens the list with GET and a refresh does not submit the form again
+A14. (c) as a salted hash 
+A15. (c) Signature
+A16. (b) 401
+A17. (a) it is encrypted and cannot be read
+A18. (b)Reads the token from the Authorizatoin:Bearer ... header
+A19. (b)false
+A20. (b)CORSMIDDLEWARE OR (a)staticfile
